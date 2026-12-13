@@ -1,0 +1,20 @@
+# CodeFactor configuration
+# This repository vendors the drawio/mxGraph runtime: 388 JS files, 739 image
+# templates and 197 stencil XML files ship as-is. Only the Java sources and the
+# project's own HTML are hand-written here, so keep the rest out of analysis.
+exclude_paths:
+  - "src/main/webapp/js/**"
+  - "src/main/webapp/templates/**"
+  - "src/main/webapp/stencils/**"
+  - "src/main/webapp/WEB-INF/**"
+  - "etc/build/**"
+
+exclude_patterns:
+  - "**/*.min.js"
+  - "**/*.min.css"
+  - "**/*.jar"
+  - "**/*.class"
+  - "**/*.png"
+  - "**/*.jpg"
+  - "**/*.gif"
+  - "**/*.svg"
