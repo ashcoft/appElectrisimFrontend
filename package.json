@@ -7,6 +7,6 @@
     "minify": "node scripts/minify-js.js"
   },
   "devDependencies": {
-    "terser": "^5.51.3"
+    "terser": "^5.51.4"
   }
 }
